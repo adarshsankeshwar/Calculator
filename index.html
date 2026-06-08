@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Calculator App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header with Theme Toggle -->
+        <header class="header">
+            <h1>Calculator</h1>
+            <button class="theme-toggle" id="themeToggle" title="Toggle Dark/Light Mode">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </header>
+
+        <!-- Main Calculator Section -->
+        <main class="calculator-wrapper">
+            <!-- Display Screen -->
+            <div class="display-panel">
+                <div class="display">
+                    <input 
+                        type="text" 
+                        id="display" 
+                        class="display-input" 
+                        placeholder="0" 
+                        readonly
+                    >
+                    <div class="error-message" id="errorMessage"></div>
+                </div>
+            </div>
+
+            <!-- Calculator Buttons Grid -->
+            <div class="buttons-grid">
+                <!-- Row 1: Clear and Operations -->
+                <button class="btn btn-clear" data-action="clear">C</button>
+                <button class="btn btn-delete" data-action="delete">⌫</button>
+                <button class="btn btn-percent" data-action="percent">%</button>
+                <button class="btn btn-operator" data-operator="/">÷</button>
+
+                <!-- Row 2: Numbers and Operations -->
+                <button class="btn btn-number" data-number="7">7</button>
+                <button class="btn btn-number" data-number="8">8</button>
+                <button class="btn btn-number" data-number="9">9</button>
+                <button class="btn btn-operator" data-operator="*">×</button>
+
+                <!-- Row 3: Numbers and Operations -->
+                <button class="btn btn-number" data-number="4">4</button>
+                <button class="btn btn-number" data-number="5">5</button>
+                <button class="btn btn-number" data-number="6">6</button>
+                <button class="btn btn-operator" data-operator="-">−</button>
+
+                <!-- Row 4: Numbers and Operations -->
+                <button class="btn btn-number" data-number="1">1</button>
+                <button class="btn btn-number" data-number="2">2</button>
+                <button class="btn btn-number" data-number="3">3</button>
+                <button class="btn btn-operator" data-operator="+">+</button>
+
+                <!-- Row 5: Zero, Decimal, and Equals -->
+                <button class="btn btn-number btn-zero" data-number="0">0</button>
+                <button class="btn btn-decimal" data-action="decimal">.</button>
+                <button class="btn btn-equals" data-action="equals">=</button>
+            </div>
+        </main>
+
+        <!-- History Panel -->
+        <aside class="history-panel">
+            <div class="history-header">
+                <h2>History</h2>
+                <button class="btn-clear-history" id="clearHistoryBtn" title="Clear History">
+                    <span>🗑️</span>
+                </button>
+            </div>
+            <div class="history-list" id="historyList">
+                <p class="history-empty">No calculations yet</p>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Modern Calculator © 2024 | Press keys (0-9, +, -, *, /, ., =, C)</p>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
